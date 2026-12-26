@@ -28,8 +28,39 @@
         monitor such as a Geiger counter detects radioactivity from the radioactive source decaying, the flask is
         shattered, releasing the poison which kills the cat. If no decaying atom triggers the monitor, the cat remains
         alive. But we cannot see if the cat is alive or dead while the box is closed meaning the cat is: <br>
-        #A test will be put here
     </p>
+
+    <button data-dialog="question0">What is the state of the cat?</button>
+    <dialog id="question0">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="wrong1">Alive</button>
+
+        <br>
+        <button data-feedback="wrong1">Dead</button>
+        <br>
+
+        <button data-feedback="wrong1">Alive and Dead</button>
+
+        <br>
+        <button data-feedback="wrong1">Alive or Dead</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="answer">
+        <p>It's none of them, the cat is in superposition</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
 
     <h2> 3:What is not Superposition </h2>
     <p> While explaining the tought experiment, Schrödinger's Cat saying that the cat is either alive or dead, or that
@@ -53,37 +84,252 @@
     <h3> 4.2:All electrons passed by slit 1</h3>
     <p> Now we close slit 2 and observe the pattern created by the electrons to see if they all actually pass by slit 2
         and make a patter like the first experiment. </p>
-    <p> Before we do the experiment what patter do you think will appear? </p>
+
+    <p>Before we conduct the experiment:</p>
+    <button data-dialog="question1"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question1">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="wrong1">Same as the first case</button>
+
+        <br>
+        <button data-feedback="correct1">Another pattern</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
+
 
     <h3> 4.3:All electrons passed by slit 2 </h3>
     <p> But maybe all electrons passed by slit 2? So now we close slit 1 and observe the pattern created by the
         electrons. </p>
-    <p> Before we do the experiment what patter do you think will appear? </p>
+    <p>Before we conduct the experiment:</p>
+    <button data-dialog="question2"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question2">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="wrong1">Same as the first case</button>
+
+        <br>
+        <button data-feedback="wrong1">Same as the second case</button>
+        <br>
+        <button data-feedback="correct1">Mirrored version of the second case</button>
+        <br>
+        <button data-feedback="wrong1">A different pattern than the ones above</button>
+
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
 
     <h3> 4.4:All electrons passed by slit 1 or 2</h3>
     <p> Clealry the last two aren't the pattern we are looking for. But maybe all electrons passed by slit 2 or 1? To
         test this we will combine the two patterns we got. </p>
-    <p> Before we do the experiment what patter do you think will appear? </p>
+    <p>Before we conduct the experiment:</p>
+    <button data-dialog="question3"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question3">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="wrong1">Same as the second case</button>
+        <br>
+        <button data-feedback="wrong1">Same as the third case</button>
+        <br>
+        <button data-feedback="correct1">A combination of cases two and three</button>
+        <br>
+        <button data-feedback="wrong1">A different pattern than the ones above</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
+
 
     <h3> 4.5:All electrons passed by slit 1 and 2</h3>
     <p> If the electrons didint just pass by 1 or 2 than maybe they passed by both of them. So one electron both passed
         slit 1 and 2. To test this hypothesis we will get the screen right up to the slit and fire one electron. </p>
-    <p> Before we do the experiment what patter do you think will appear? </p>
+    <p>Before we conduct the experiment:</p>
+    <button data-dialog="question4"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question4">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="correct1">Just one dot on one side</button>
+        <br>
+        <button data-feedback="wrong1">A combination of cases two and three</button>
+        <br>
+        <button data-feedback="wrong1">A different pattern than the ones above</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
 
     <h3> 4.6:All electrons didint pass by any slit</h3>
     <p> If the electrons didint just pass by 1 and 2 than maybe they didint pass by the slits at all. To test this
         hypothesis we close both screens and observe the created pattern. </p>
-    <p> Before we do the experiment what patter do you think will appear? </p>
+    <p>Before we conduct the experiment:</p>
+    <button data-dialog="question5"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question5">
+        <p>What pattern do you think will appear?</p>
+
+        <button data-feedback="wrong1">The first pattern</button>
+        <br>
+        <button data-feedback="correct1">No patern at all</button>
+        <br>
+        <button data-feedback="wrong1">A different pattern than the ones above</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
+
 
     <h3> 4.7:Adding a light source to catch the electrons</h3>
     <p> If we can't find which slits the electrons are passing by looking at the patterns, what if we add a light source
         that shines brightly which slit the electrons pass by? If we see a flash infront of slit 1 we will know that
         they are passing slit 1 and if we see a flash infront of slit 2 we will know that this time they are passing
         slit 2. </p>
-    <p> As usual before we do the experiment what patter do you think will appear? </p>
+    <p> As usual before we do the experiment: </p>
+    <button data-dialog="question6"> What kinde of pattern do you think will appear?
+    </button>
+    <dialog id="question6">
+        <p>What pattern do you think will appear?</p>
 
-    <p> Now there is no superposition because there is an observer, the light source in this case. Than if the light
-        source is the observer for this experiment what do you think an observer is in general?</p>
+        <button data-feedback="wrong1">The first pattern</button>
+        <br>
+        <button data-feedback="wrong1">No pattern at all</button>
+        <br>
+        <button data-feedback="correct1">The pattern at case 4</button>
+        <br>
+        <button data-feedback="wrong1">A different pattern than the ones above</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct1">
+        <p>That's right! This pattern will appear lets see how.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <p> Now there is no superposition because there is an observer. Than if there is an observer
+        for this experiment what do you think an observer is in general?</p>
+
+    <button data-dialog="question7"> What is an observer?
+    </button>
+    <dialog id="question7">
+        <p>Taking in to account the result of this case how would you define an observer?</p>
+
+        <button data-feedback="wrong1">An observer is some things consciousness, for this experiment it is out
+            consciousness
+            because we are seeing the light thats emited by the light source </button>
+        <br>
+        <button data-feedback="wrong1">An observer is the measuring device itself, regardless of
+            whether it interacts with the particle or obtains any information
+            about its state. In this case it is the light even if it doesnt interact with the electrons. </button>
+        <br>
+        <button data-feedback="correct7">An observer is a physical system or measurement apparatus
+            that interacts with a quantum system. In this case, the light interacts with the particle.
+        </button>
+        <br>
+        <button data-feedback="wrong1">Something else entierly</button>
+
+        <br>
+        <br>
+
+        <button class="close-dialog">Close</button>
+    </dialog>
+
+
+    <dialog id="wrong1">
+        <p>Not quite! Think about it again.</p>
+        <button class="back-to-question">Back to question</button>
+    </dialog>
+
+    <dialog id="correct7">
+        <p>That's right! An observer is a physical system or measurement apparatus
+            that interacts with a quantum system and produces a measurable
+            result. In this case, the light interacts with the particle,
+            allowing information about its state to be obtained.</p>
+        <button class="close-dialog">Close</button>
+    </dialog>
 
 
     <h3> 4.8:Conclusion</h3>
@@ -100,5 +346,89 @@
     </p>
 
 </body>
+
+
+<script>
+    let attempts = 0;
+    const totalOptions = 4;
+
+
+    // Question açma
+    document.querySelectorAll("[data-dialog]").forEach(button => {
+        button.addEventListener("click", () => {
+            document.getElementById(button.dataset.dialog).showModal();
+        });
+    });
+
+    // Cevaplar
+    document.querySelectorAll("[data-feedback]").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const feedbackId = button.dataset.feedback;
+            const question = button.closest("dialog");
+
+            if (feedbackId.startsWith("wrong")) {
+
+                attempts++;
+
+                const wrongDialog = document.getElementById(feedbackId);
+
+                wrongDialog.dataset.previousQuestion = question.id;
+
+                question.close();
+                wrongDialog.showModal();
+
+                if (attempts === totalOptions) { // Tek baştaki soru için önemli
+                    question.dataset.finished = "true";
+                }
+            } else {
+
+                // Doğru
+                question.close();
+                document.getElementById(feedbackId).showModal();
+
+            }
+
+        });
+
+    });
+
+    // soruya dönüş
+    document.querySelectorAll(".back-to-question").forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            const wrongDialog = button.closest("dialog");
+            const questionId = wrongDialog.dataset.previousQuestion;
+
+            wrongDialog.close();
+
+            const question = document.getElementById(questionId);
+
+            if (question.dataset.finished === "true") {
+
+                question.close();
+
+                document.getElementById("answer").showModal();
+
+            } else {
+
+                question.showModal();
+
+            }
+
+        });
+
+    });
+
+    //kapama düğmesi
+    document.querySelectorAll(".close-dialog").forEach(button => {
+        button.addEventListener("click", () => {
+            button.closest("dialog").close();
+        });
+    });
+
+</script>
 
 </html>
